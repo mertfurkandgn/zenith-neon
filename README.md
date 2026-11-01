@@ -55,17 +55,22 @@ Works in VS Code, Cursor, VSCodium and other editors compatible with VS Code.
 ```jsonc
 {
   "editor.fontFamily": "'JetBrains Mono', Consolas, monospace",
-  "editor.fontSize": 14,
+  "editor.fontSize": 14.4,
   "editor.lineHeight": 1.4,
   "editor.letterSpacing": 0,
+  "editor.disableMonospaceOptimizations": true,
+  "editor.cursorSmoothCaretAnimation": "off",
   "editor.semanticHighlighting.enabled": true,
   "editor.bracketPairColorization.enabled": true,
   "editor.guides.bracketPairs": "active",
-  "editor.stickyScroll.enabled": true
+  "editor.stickyScroll.enabled": true,
+  "window.zoomLevel": 0
 }
 ```
 
-The screenshots use exactly these settings with [JetBrains Mono](https://www.jetbrains.com/lp/mono/). Keep `editor.letterSpacing` at `0`: fractional values make selection boxes and the cursor drift away from the text on Windows at 125 % display scaling. Sticky scroll pins the enclosing function or block to the top of the editor, and the theme styles it so the current scope is always visible.
+The screenshots use exactly these settings with [JetBrains Mono](https://www.jetbrains.com/lp/mono/).
+
+On Windows at 125 % display scaling, Monaco can cache a wrong character width. The caret and selection then drift to the right of the glyphs, and opening or closing the explorer often makes the drift appear or disappear. Three settings prevent that: `letterSpacing` must stay at `0` (fractional spacing accumulates), `fontSize` should be a multiple of `0.8` so device pixels stay whole (`14.4 × 1.25 = 18`), and `editor.disableMonospaceOptimizations` must be `true` so the editor measures real glyph widths instead of assuming a fixed cell. Sticky scroll pins the enclosing function or block to the top of the editor.
 
 ## Research basis
 
