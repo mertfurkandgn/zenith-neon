@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Published on Open VSX; install instructions updated.
+
 ## 1.0.3
 
 - Install instructions now describe installing from the release `.vsix`, since the theme is not on the marketplaces yet.

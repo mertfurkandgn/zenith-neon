@@ -44,7 +44,9 @@ Background `#0B0D18`. Contrast follows the WCAG 2.2 formula.
 
 ## Install
 
-Zenith Neon is not on the extension marketplaces yet. Install it from the release file:
+**Cursor, VSCodium and other Open VSX editors:** search for **Zenith Neon** in the Extensions view (`Ctrl+Shift+X`), or open it on [Open VSX](https://open-vsx.org/extension/mertfurkandgn/zenith-neon). Then run **Preferences: Color Theme** (`Ctrl+K Ctrl+T`) and choose **Zenith Neon**.
+
+**VS Code**, until it is on the Visual Studio Marketplace, or any editor offline:
 
 1. Download the `.vsix` file from the [latest release](https://github.com/mertfurkandgn/zenith-neon/releases/latest).
 2. In the Extensions view (`Ctrl+Shift+X`), open the `...` menu, choose **Install from VSIX...** and pick the file. From a terminal, `code --install-extension zenith-neon-<version>.vsix` does the same (`cursor` or `codium` instead of `code` for those editors).
