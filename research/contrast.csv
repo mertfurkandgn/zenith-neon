@@ -1,0 +1,19 @@
+theme,extension,version,marketplace_installs_2026_10_21,editor_background,comment_colour,comment_as_rendered,contrast,passes_aa_4_5,passes_aaa_7
+"GitHub Dark Default",GitHub.github-vscode-theme,6.3.5,20416000,#0D1117,#8B949E,#8B949E,6.15,true,false
+"One Dark Pro",zhuangtongfa.Material-theme,3.20.3,12853789,#282C34,#7F848E,#7F848E,3.73,false,false
+"Dracula Theme",dracula-theme.theme-dracula,2.25.1,11074983,#282A36,#6272A4,#6272A4,3.03,false,false
+"Atom One Dark",akamud.vscode-theme-onedark,2.3.0,7388443,#282C34,#5C6370,#5C6370,2.32,false,false
+"Ayu Mirage",teabyii.ayu,1.5.0,4229331,#242936,#6E7C8F,#6E7C8F,3.42,false,false
+"Winter is Coming (Dark Blue)",johnpapa.winteriscoming,1.5.0,3760905,#011627,#999999,#999999,6.44,true,false
+"Night Owl",sdras.night-owl,2.1.1,3600290,#011627,#637777,#637777,3.87,false,false
+"Tokyo Night",enkia.tokyo-night,1.1.2,2987726,#1A1B26,#51597D,#51597D,2.50,false,false
+"SynthWave '84",RobbOwen.synthwave-vscode,0.1.20,2562919,#262335,#848BBD,#848BBD,4.66,true,false
+"Shades of Purple",ahmadawais.shades-of-purple,7.3.6,2354397,#2D2B55,#B362FF,#B362FF,3.85,false,false
+"Cobalt2",wesbos.theme-cobalt2,2.4.3,1908251,#193549,#0088FF,#0088FF,3.62,false,false
+"Bearded Theme Monokai Metallian",BeardedBear.beardedtheme,10.1.0,1525652,#1E212B,#535B75,#535B75,2.39,false,false
+"Catppuccin Mocha",Catppuccin.catppuccin-vsc,3.19.0,1460020,#1E1E2E,#9399B2,#9399B2,5.81,true,false
+"Noctis",liviuschera.noctis,10.43.3,1397902,#052529,#5B858B,#5B858B,3.97,false,false
+"Nord",arcticicestudio.nord-visual-studio-code,0.19.0,1295992,#2E3440,#616E88,#616E88,2.43,false,false
+"Gruvbox Dark Medium",jdinhlife.gruvbox,1.29.1,1078074,#282828,#928374,#928374,4.02,false,false
+"Omni",rocketseat.theme-omni,1.0.12,1017355,#191622,#5A4B81,#5A4B81,2.34,false,false
+"Zenith Neon",mertfurkandgn.zenith-neon,1.0.3,,#0B0D18,#A193D7,#A193D7,7.07,true,true

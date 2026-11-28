@@ -8,15 +8,15 @@ A neon cyber-zen dark theme where every kind of code has its own colour, every c
 
 **15 roles, 15 colours.** Keywords, declarations, functions, types, strings, numbers, constants, variables, properties, parameters, operators, punctuation, tags, regular expressions and comments each get their own hue. You can tell what a word *is* before you read it.
 
-**AAA contrast on everything, comments included.** Every syntax colour reaches at least 7:1 against the background, the WCAG 2.2 AAA level for body text. For comparison, none of the 17 most-installed dark themes reach 7:1 on comments, and 13 of them fall below even 4.5:1.
+**AAA contrast on everything, comments included.** Every syntax colour reaches at least 7:1 against the background, the WCAG 2.2 AAA level for body text. For comparison, I measured 17 of the most-installed dark themes (all those also published on Open VSX): none reach 7:1 on comments, and 13 fall below even 4.5:1. The [measurements](research/contrast.csv) and the [script that produces them](research/contrast.js) are in this repository.
 
 **Tested for colour blindness.** The palette was checked in simulations of protanopia, deuteranopia and tritanopia (Machado et al., 2009), and no two roles collapse into the same colour. Where hues come closest, style carries the meaning too: comments and parameters are italic, and function and type definitions are bold.
 
-![The same code under a deuteranopia simulation](https://raw.githubusercontent.com/mertfurkandgn/zenith-neon/main/images/deuteranopia.png)
+![The same code with normal vision and under a deuteranopia simulation](https://raw.githubusercontent.com/mertfurkandgn/zenith-neon/main/images/colour-blind.png)
 
-*Above: the same code as seen with deuteranopia, the most common form of red-green colour blindness.*
+*Left: normal vision. Right: the same code as seen with deuteranopia, the most common form of red-green colour blindness.*
 
-**Already familiar.** The colour roles follow what the 17 most-installed dark themes (about 81 million installs combined) mostly agree on: violet and pink keywords, blue functions, green strings, yellow types, orange numbers and neutral variables. Your habits carry over on day one.
+**Already familiar.** The colour roles follow the conventions most popular dark themes share: violet and pink keywords, blue functions, green strings, yellow types, orange numbers and neutral variables. Your habits carry over on day one.
 
 **A quiet workspace.** The interface stays dark and low-key, and neon appears only where it carries meaning: the cursor, the active line number, errors and your code.
 
@@ -44,8 +44,10 @@ Background `#0B0D18`. Contrast follows the WCAG 2.2 formula.
 
 ## Install
 
-1. Open the Extensions view (`Ctrl+Shift+X`) and search for **Zenith Neon**.
-2. Click **Install**.
+Zenith Neon is not on the extension marketplaces yet. Install it from the release file:
+
+1. Download the `.vsix` file from the [latest release](https://github.com/mertfurkandgn/zenith-neon/releases/latest).
+2. In the Extensions view (`Ctrl+Shift+X`), open the `...` menu, choose **Install from VSIX...** and pick the file. From a terminal, `code --install-extension zenith-neon-<version>.vsix` does the same (`cursor` or `codium` instead of `code` for those editors).
 3. Run **Preferences: Color Theme** (`Ctrl+K Ctrl+T`) and choose **Zenith Neon**.
 
 Works in VS Code, Cursor, VSCodium and other editors compatible with VS Code.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Install instructions now describe installing from the release `.vsix`, since the theme is not on the marketplaces yet.
+- Added `research/contrast.js` and `research/contrast.csv`: the comment-contrast comparison with 17 popular dark themes, measured from pinned Open VSX versions.
+- New editor-only screenshot and a side-by-side normal / deuteranopia image.
+
 ## 1.0.2
 
 - Recommended settings now prevent caret and selection drift on Windows at 125 % scaling: `editor.disableMonospaceOptimizations`, font size `14.4`, letter spacing `0`, smooth caret animation off, zoom level `0`.
