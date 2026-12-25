@@ -18,7 +18,7 @@ A neon cyber-zen dark theme where every kind of code has its own colour, every c
 
 **Already familiar.** The colour roles follow the conventions most popular dark themes share: violet and pink keywords, blue functions, green strings, yellow types, orange numbers and neutral variables. Your habits carry over on day one.
 
-**A quiet workspace.** The interface stays dark and low-key, and neon appears only where it carries meaning: the cursor, the active line number, errors and your code.
+**A quiet workspace.** The interface stays dark, file names and menus stay light enough to read, and neon appears where it carries meaning: the cursor, the active line number, errors and your code.
 
 ## Palette
 
@@ -44,9 +44,9 @@ Background `#0B0D18`. Contrast follows the WCAG 2.2 formula.
 
 ## Install
 
-**Cursor, VSCodium and other Open VSX editors:** search for **Zenith Neon** in the Extensions view (`Ctrl+Shift+X`), or open it on [Open VSX](https://open-vsx.org/extension/mertfurkandgn/zenith-neon). Then run **Preferences: Color Theme** (`Ctrl+K Ctrl+T`) and choose **Zenith Neon**.
+Search for **Zenith Neon** in the Extensions view (`Ctrl+Shift+X`), or open it on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=mertfurkandgn.zenith-neon) or [Open VSX](https://open-vsx.org/extension/mertfurkandgn/zenith-neon). Then run **Preferences: Color Theme** (`Ctrl+K Ctrl+T`) and choose **Zenith Neon**.
 
-**VS Code**, until it is on the Visual Studio Marketplace, or any editor offline:
+To install from a file instead:
 
 1. Download the `.vsix` file from the [latest release](https://github.com/mertfurkandgn/zenith-neon/releases/latest).
 2. In the Extensions view (`Ctrl+Shift+X`), open the `...` menu, choose **Install from VSIX...** and pick the file. From a terminal, `code --install-extension zenith-neon-<version>.vsix` does the same (`cursor` or `codium` instead of `code` for those editors).

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- File names, breadcrumbs, the status bar and ignored files are lighter and easier to read.
+- Install instructions now point to the Visual Studio Marketplace and Open VSX.
+- Marketplace listing uses the name Zenith Neon Theme and search terms that match how people look for a neon or colour-blind theme.
+
 ## 1.0.4
 
 - Published on Open VSX; install instructions updated.

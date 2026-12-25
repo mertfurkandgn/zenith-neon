@@ -1,8 +1,8 @@
 {
   "name": "zenith-neon",
-  "displayName": "Zenith Neon",
-  "description": "Neon cyber-zen dark theme: 15 distinct code colours, WCAG AAA contrast on every colour, tested for colour blindness.",
-  "version": "1.0.4",
+  "displayName": "Zenith Neon Theme",
+  "description": "Neon dark theme for VS Code and Cursor: 15 distinct code colours, WCAG AAA contrast, tested for colour blindness.",
+  "version": "1.0.5",
   "publisher": "mertfurkandgn",
   "author": "mertfurkandgn",
   "license": "MIT",
@@ -30,8 +30,8 @@
     "dark theme",
     "color theme",
     "neon",
+    "neon theme",
     "cyberpunk",
-    "tokyo",
     "zen",
     "accessible",
     "accessibility",
@@ -39,6 +39,10 @@
     "wcag",
     "color blind",
     "colorblind",
+    "colorblind theme",
+    "deuteranopia",
+    "vscode",
+    "cursor",
     "semantic highlighting"
   ],
   "files": [
