@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- README: shorter introduction, quick install command and a chart comparing comment contrast in 17 popular dark themes.
+- README: the colour-blindness section now says which hues get close in the simulations.
+- Research notes and references moved to `research/README.md`.
+
 ## 1.0.5
 
 - File names, breadcrumbs, the status bar and ignored files are lighter and easier to read.
